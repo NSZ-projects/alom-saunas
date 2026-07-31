@@ -1,0 +1,71 @@
+import Image from 'next/image';
+
+import { ProductCta } from '@/components/ProductCta';
+import { Sigil } from '@/components/Sigil';
+import { Product } from '@/content/site';
+
+interface ProductSectionProps {
+  /** The lead product carries the section heading above it, so it needs more room. */
+  lead?: boolean;
+  product: Product;
+}
+
+export const ProductSection = ({ lead = false, product }: ProductSectionProps) => {
+  const media = (
+    <div className="frame aspect-[16/10]" data-slide={product.imageSide}>
+      <div className="absolute inset-0 scale-[1.12]" data-parallax>
+        <Image
+          alt={product.imageAlt}
+          className="object-cover"
+          fill
+          sizes="(max-width: 760px) 100vw, 50vw"
+          src={product.image}
+        />
+      </div>
+    </div>
+  );
+
+  /* Only the media carries data-slide: below 760px that attribute doubles as the
+     ordering hook that hoists the photograph above the copy. */
+  const copy = (
+    <div data-reveal>
+      <div className="flex items-center gap-4">
+        <Sigil color={product.accent} name={product.sigil} />
+        <span className="font-serif text-[44px] leading-none" style={{ color: product.accent }}>
+          {product.numeral}
+        </span>
+      </div>
+      <h3 className="mt-5 font-serif text-[34px] leading-tight font-normal">{product.heading}</h3>
+      <p className="text-ink/70 mt-5 max-w-[46ch] text-[15px] leading-[1.9]">{product.body}</p>
+      <ProductCta accent={product.accent} enquiryLabel={product.enquiryLabel} label={product.cta} />
+    </div>
+  );
+
+  const Wrapper = lead ? 'div' : 'section';
+
+  return (
+    <Wrapper
+      className={lead ? '' : 'section-short'}
+      id={`creation-${product.id}`}
+      style={
+        lead
+          ? undefined
+          : { background: product.background, borderTop: `1px solid ${product.borderColor}` }
+      }
+    >
+      <div className="shell auto-grid items-center gap-[clamp(32px,5vw,64px)]">
+        {product.imageSide === 'left' ? (
+          <>
+            {media}
+            {copy}
+          </>
+        ) : (
+          <>
+            {copy}
+            {media}
+          </>
+        )}
+      </div>
+    </Wrapper>
+  );
+};
