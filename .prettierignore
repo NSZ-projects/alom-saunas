@@ -1,0 +1,8 @@
+# Managed by create-next-app / the Next.js CLI
+AGENTS.md
+CLAUDE.md
+
+.next/
+node_modules/
+package-lock.json
+public/
