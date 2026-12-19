@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useEffect, useState } from 'react';
 
 import { AlomLogo } from '@/components/AlomLogo';
@@ -44,31 +45,31 @@ export const Nav = () => {
           boxShadow: glass ? '0 1px 0 rgb(247 245 240 / 0.035)' : 'none',
         }}
       >
-        <a
+        <Link
           aria-label="Álom Saunas — back to top"
           className="block w-[132px] max-[760px]:w-[84px]"
-          href="#top"
+          href="/#top"
         >
           <AlomLogo className="w-full" />
-        </a>
+        </Link>
 
         <div className="flex items-center gap-[clamp(18px,2.4vw,34px)] max-[760px]:hidden">
           {NAV_LINKS.map(({ href, label }) => (
-            <a
+            <Link
               className="text-bone/85 hover:border-ember hover:text-ember border-b border-transparent pb-1 text-[10px] font-medium tracking-[0.26em] uppercase transition-[opacity,color,border-color] duration-[300ms]"
               href={href}
               key={href}
               style={{ textShadow: '0 1px 8px rgb(24 24 24 / 0.45)' }}
             >
               {label}
-            </a>
+            </Link>
           ))}
-          <a
+          <Link
             className="rounded-button bg-copper text-bone hover:bg-copper-dark hover:text-bone px-[22px] py-3 text-[10px] font-semibold tracking-[0.22em] uppercase transition-colors duration-[300ms]"
-            href="#enquire"
+            href="/#enquire"
           >
             Enquire
-          </a>
+          </Link>
         </div>
 
         <button
@@ -100,22 +101,22 @@ export const Nav = () => {
           id="mobile-menu"
         >
           {NAV_LINKS.map(({ href, label }) => (
-            <a
+            <Link
               className="text-bone hover:text-ember font-serif text-2xl"
               href={href}
               key={href}
               onClick={() => setMenuOpen(false)}
             >
               {label}
-            </a>
+            </Link>
           ))}
-          <a
+          <Link
             className="rounded-button bg-copper text-bone hover:bg-copper-dark hover:text-bone px-8 py-4 text-xs font-semibold tracking-[0.22em] uppercase"
-            href="#enquire"
+            href="/#enquire"
             onClick={() => setMenuOpen(false)}
           >
             Enquire
-          </a>
+          </Link>
         </div>
       )}
     </>

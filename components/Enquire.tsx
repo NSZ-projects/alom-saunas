@@ -34,7 +34,6 @@ export const Enquire = () => (
             <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
             <a href={SITE.phoneHref}>{SITE.phone}</a>
           </div>
-          <p className="text-ink/40 mt-3 text-xs">{SITE.phoneNote}</p>
         </div>
 
         <EnquiryForm />

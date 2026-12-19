@@ -37,7 +37,7 @@ export const HeroImmersive = () => {
     return () => cancelAnimationFrame(id);
   }, [slide]);
 
-  /* The timer is keyed on `slide`, so stepping through manually also resets the dwell. */
+  /* Autoplay only: each slide dwells for HERO.interval seconds. */
   useEffect(() => {
     const timer = setInterval(() => go(slide + 1), HERO.interval * 1000);
     return () => clearInterval(timer);
@@ -115,7 +115,7 @@ export const HeroImmersive = () => {
 
       <div
         aria-hidden
-        className="text-bone/55 pointer-events-none absolute left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-1.5 text-[10px] font-medium tracking-[0.34em] uppercase"
+        className="text-bone/55 pointer-events-none absolute left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-1.5 text-[10px] font-medium tracking-[0.34em] uppercase max-[760px]:hidden"
         style={{
           bottom: 'calc(40px + var(--cookie-pad, 0px))',
           animation: 'scrollcue 2.6s ease-in-out infinite',
@@ -125,23 +125,6 @@ export const HeroImmersive = () => {
         <span className="text-base leading-none">⌄</span>
       </div>
 
-      <button
-        aria-label="Previous image"
-        className="text-bone/50 hover:text-bone absolute top-1/2 left-[clamp(12px,2vw,28px)] z-10 -translate-y-1/2 font-serif text-[40px] leading-none transition-opacity duration-[300ms]"
-        onClick={() => go(slide - 1)}
-        type="button"
-      >
-        ‹
-      </button>
-      <button
-        aria-label="Next image"
-        className="text-bone/50 hover:text-bone absolute top-1/2 right-[clamp(12px,2vw,28px)] z-10 -translate-y-1/2 font-serif text-[40px] leading-none transition-opacity duration-[300ms]"
-        onClick={() => go(slide + 1)}
-        type="button"
-      >
-        ›
-      </button>
-
       <div
         className="absolute right-[clamp(20px,4vw,44px)] z-10 flex flex-col items-end gap-1.5"
         style={{ bottom: 'calc(32px + var(--cookie-pad, 0px))' }}
@@ -149,7 +132,9 @@ export const HeroImmersive = () => {
         <p aria-live="polite" className="text-bone/45 text-[11px] font-medium tracking-[0.16em]">
           {pad(slide + 1)} / {pad(HERO_SLIDES.length)}
         </p>
-        <p className="text-bone/30 text-[9px] tracking-[0.08em]">
+        {/* The Unsplash licence needs no credit; it stays on wide screens only, where it
+            clears the calls to action. */}
+        <p className="text-bone/30 text-[9px] tracking-[0.08em] max-[760px]:hidden">
           Photo by{' '}
           <a
             className="hover:text-bone/80 decoration-bone/20 underline underline-offset-2 transition-colors"

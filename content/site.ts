@@ -39,18 +39,17 @@ export const SITE = {
   ogDescription:
     'Bespoke saunas, steam rooms and wellness spaces, designed and built across the UK.',
   email: 'hello@alomsaunas.co.uk',
-  phone: '+44 (0)100 000 0000',
-  phoneHref: 'tel:+441000000000',
-  phoneNote: 'Placeholder number — replace before launch.',
+  phone: '0113 487 5942',
+  phoneHref: 'tel:+441134875942',
   footer: '© 2026 Álom Saunas · Based in Yorkshire',
   areaServed: 'United Kingdom',
 };
 
 export const NAV_LINKS = [
-  { label: 'The craft', href: '#craft' },
-  { label: 'Our work', href: '#creations' },
-  { label: 'Process', href: '#process' },
-  { label: 'Aftercare', href: '#aftercare' },
+  { label: 'The craft', href: '/#craft' },
+  { label: 'Our work', href: '/#creations' },
+  { label: 'Process', href: '/#process' },
+  { label: 'Aftercare', href: '/#aftercare' },
 ];
 
 export const HERO = {
@@ -181,7 +180,7 @@ export const PRODUCTS: Product[] = [
   {
     id: 'wellness',
     numeral: '03',
-    sigil: 'gym',
+    sigil: 'ice',
     accent: 'var(--color-olive)',
     background: 'var(--color-tint-gym)',
     borderColor: 'rgb(111 132 101 / 0.4)',
@@ -195,44 +194,16 @@ export const PRODUCTS: Product[] = [
     closing: 'The equipment is important. How everything works together is what makes the space.',
     cta: 'Commission a wellness space',
     imageSide: 'left',
-    image: '/images/work/wellness-lounge.jpg',
-    imageAlt:
-      'Wellness room seen through glass, with a seating area and basin beside a timber sauna and its heater',
+    image: '/images/work/wellness-suite.jpg',
+    imageAlt: 'Wellness suite with a curved mosaic shower beside a glass-fronted timber sauna',
     enquiryLabel: 'Wellness space',
   },
 ];
 
 export const CASE_STUDIES = {
   eyebrow: 'Case studies',
-  heading: 'A recent project.',
-  project: {
-    meta: '[LOCATION] · [YEAR]',
-    name: '[Project name]',
-    brief:
-      'A private wellness suite with a timber sauna, a mosaic-tiled steam room and a shower, designed and built by us from the stud framing up.',
-    materials:
-      'Timber-lined sauna with backlit benches, mosaic tile, brushed-brass fittings, frameless glass and large-format stone-effect floor tiles.',
-    image: '/images/work/case-suite.jpg',
-    imageAlt:
-      'The finished suite: steam room, mosaic shower and glass-fronted timber sauna side by side',
-    gallery: [
-      {
-        image: '/images/work/case-framing.jpg',
-        imageAlt: 'Timber stud framing and insulation boards going up for the suite',
-        caption: 'Framing',
-      },
-      {
-        image: '/images/work/case-steam-build.jpg',
-        imageAlt: 'The mosaic-tiled steam room and bench before the glass went in',
-        caption: 'Steam room, before glazing',
-      },
-      {
-        image: '/images/work/case-sauna-fitout.jpg',
-        imageAlt: 'The timber sauna during fit-out, before the heater was installed',
-        caption: 'Sauna fit-out',
-      },
-    ],
-  },
+  heading: 'Recent projects.',
+  cardCta: 'View project',
 };
 
 export const PROCESS = {
