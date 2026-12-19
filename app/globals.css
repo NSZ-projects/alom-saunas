@@ -309,6 +309,34 @@
   }
 }
 
+/* Process timeline: each segment draws in, one after another, once its list is
+   shown. Static (fully drawn) when motion is reduced. */
+.timeline-seg {
+  transition: transform 0.9s var(--ease-expo);
+  transition-delay: calc(var(--i, 0) * 160ms + 250ms);
+}
+
+.timeline-seg-x {
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.timeline-seg-y {
+  transform: scaleY(0);
+  transform-origin: center top;
+}
+
+[data-shown] .timeline-seg {
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline-seg {
+    transform: none;
+    transition: none;
+  }
+}
+
 /* Word-by-word heading reveal (the Story h2) */
 .word-reveal span {
   display: inline-block;
