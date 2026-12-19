@@ -84,11 +84,6 @@ export const HERO_SLIDES = [
     alt: 'Cold plunge pool beside a timber sauna',
     credit: { name: 'Yann Allegre', href: 'https://unsplash.com/@yannallegre' },
   },
-  {
-    src: '/images/hero/hero-4-gym.webp',
-    alt: 'Private gym finished in timber',
-    credit: { name: 'Delaney Van', href: 'https://unsplash.com/@delaneyvan' },
-  },
 ];
 
 export const TRUST_ITEMS = [
@@ -132,8 +127,8 @@ export const CRAFT = {
     'Some projects are compact. Others become complete wellness environments.',
     'Either way, the principle is the same: design it properly before we build it.',
   ],
-  image: '/images/craft-hands.webp',
-  imageAlt: 'A joiner’s hands working a length of timber',
+  image: '/images/work/craft.jpg',
+  imageAlt: 'Timber stud framing and insulation boards going up for a sauna and steam room build',
 };
 
 export const CREATIONS_INTRO = {
@@ -158,8 +153,8 @@ export const PRODUCTS: Product[] = [
     closing: 'The important thing isn’t just making the room hot. It’s making the whole room work.',
     cta: 'Commission a sauna',
     imageSide: 'left',
-    image: '/images/creation-sauna.webp',
-    imageAlt: 'Bespoke sauna interior in pale timber',
+    image: '/images/work/sauna.jpg',
+    imageAlt: 'Our timber sauna with backlit tiered benches and a black electric heater',
     enquiryLabel: 'Sauna',
   },
   {
@@ -178,17 +173,18 @@ export const PRODUCTS: Product[] = [
     closing: 'Beautiful on the surface. Properly engineered underneath.',
     cta: 'Commission a steam room',
     imageSide: 'right',
-    image: '/images/creation-steam.webp',
-    imageAlt: 'Steam room with soft light diffused through vapour',
+    image: '/images/work/steam.jpg',
+    imageAlt:
+      'Mosaic-tiled steam room with an L-shaped bench, brass fittings and a frameless glass door',
     enquiryLabel: 'Steam room',
   },
   {
     id: 'wellness',
     numeral: '03',
-    sigil: 'ice',
-    accent: 'var(--color-stone-blue)',
-    background: 'var(--color-tint-ice)',
-    borderColor: 'rgb(110 140 160 / 0.4)',
+    sigil: 'gym',
+    accent: 'var(--color-olive)',
+    background: 'var(--color-tint-gym)',
+    borderColor: 'rgb(111 132 101 / 0.4)',
     heading: 'Wellness spaces',
     body: [
       'A wellness space is about more than any single piece of equipment.',
@@ -199,44 +195,44 @@ export const PRODUCTS: Product[] = [
     closing: 'The equipment is important. How everything works together is what makes the space.',
     cta: 'Commission a wellness space',
     imageSide: 'left',
-    // Unsplash photo by Andreas Andreas Conrad (unsplash.com/@frontrowsociety_net),
-    // free under the Unsplash licence. Placeholder until project photography exists.
-    image: '/images/creation-wellness.webp',
-    imageAlt: 'Timber-lined relaxation lounge with loungers and a stone floor',
+    image: '/images/work/wellness-lounge.jpg',
+    imageAlt:
+      'Wellness room seen through glass, with a seating area and basin beside a timber sauna and its heater',
     enquiryLabel: 'Wellness space',
   },
 ];
 
 export const CASE_STUDIES = {
   eyebrow: 'Case studies',
-  heading: 'Three recent commissions.',
-  note: 'Placeholders below, to be replaced with real project photographs, locations and figures before launch.',
-  items: [
-    {
-      meta: '[LOCATION] · [YEAR]',
-      name: '[Project name]',
-      brief: '[what the client asked for and the constraints of the site].',
-      materials: '[timber, stone and finishes used].',
-      image: null,
-      imageAlt: 'Case study photograph — garden sauna, exterior',
-    },
-    {
-      meta: '[LOCATION] · [YEAR]',
-      name: '[Project name]',
-      brief: '[what the client asked for and the constraints of the site].',
-      materials: '[timber, stone and finishes used].',
-      image: null,
-      imageAlt: 'Case study photograph — steam room interior',
-    },
-    {
-      meta: '[LOCATION] · [YEAR]',
-      name: '[Project name]',
-      brief: '[what the client asked for and the constraints of the site].',
-      materials: '[timber, stone and finishes used].',
-      image: null,
-      imageAlt: 'Case study photograph — cold plunge & gym',
-    },
-  ],
+  heading: 'A recent project.',
+  project: {
+    meta: '[LOCATION] · [YEAR]',
+    name: '[Project name]',
+    brief:
+      'A private wellness suite with a timber sauna, a mosaic-tiled steam room and a shower, designed and built by us from the stud framing up.',
+    materials:
+      'Timber-lined sauna with backlit benches, mosaic tile, brushed-brass fittings, frameless glass and large-format stone-effect floor tiles.',
+    image: '/images/work/case-suite.jpg',
+    imageAlt:
+      'The finished suite: steam room, mosaic shower and glass-fronted timber sauna side by side',
+    gallery: [
+      {
+        image: '/images/work/case-framing.jpg',
+        imageAlt: 'Timber stud framing and insulation boards going up for the suite',
+        caption: 'Framing',
+      },
+      {
+        image: '/images/work/case-steam-build.jpg',
+        imageAlt: 'The mosaic-tiled steam room and bench before the glass went in',
+        caption: 'Steam room, before glazing',
+      },
+      {
+        image: '/images/work/case-sauna-fitout.jpg',
+        imageAlt: 'The timber sauna during fit-out, before the heater was installed',
+        caption: 'Sauna fit-out',
+      },
+    ],
+  },
 };
 
 export const PROCESS = {

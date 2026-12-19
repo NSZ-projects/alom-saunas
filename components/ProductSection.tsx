@@ -12,13 +12,16 @@ interface ProductSectionProps {
 
 export const ProductSection = ({ lead = false, product }: ProductSectionProps) => {
   const media = (
-    <div className="frame aspect-[16/10]" data-slide={product.imageSide}>
+    <div
+      className="frame aspect-[4/5] max-h-[min(760px,85vh)] w-full"
+      data-slide={product.imageSide}
+    >
       <div className="absolute inset-0 scale-[1.12]" data-parallax>
         <Image
           alt={product.imageAlt}
           className="object-cover"
           fill
-          sizes="(max-width: 760px) 100vw, 50vw"
+          sizes="(max-width: 760px) 100vw, 45vw"
           src={product.image}
         />
       </div>

@@ -146,13 +146,13 @@ export const HeroImmersive = () => {
         className="absolute right-[clamp(20px,4vw,44px)] z-10 flex flex-col items-end gap-1.5"
         style={{ bottom: 'calc(32px + var(--cookie-pad, 0px))' }}
       >
-        <p aria-live="polite" className="text-bone/72 text-[13px] font-semibold tracking-[0.12em]">
+        <p aria-live="polite" className="text-bone/45 text-[11px] font-medium tracking-[0.16em]">
           {pad(slide + 1)} / {pad(HERO_SLIDES.length)}
         </p>
-        <p className="text-bone/50 text-[10px] tracking-[0.08em]">
+        <p className="text-bone/30 text-[9px] tracking-[0.08em]">
           Photo by{' '}
           <a
-            className="text-bone/50 hover:text-bone underline underline-offset-2"
+            className="hover:text-bone/80 decoration-bone/20 underline underline-offset-2 transition-colors"
             href={`${HERO_SLIDES[slide].credit.href}?utm_source=alom_saunas&utm_medium=referral`}
             rel="noreferrer"
             target="_blank"
@@ -161,7 +161,7 @@ export const HeroImmersive = () => {
           </a>{' '}
           on{' '}
           <a
-            className="text-bone/50 hover:text-bone underline underline-offset-2"
+            className="hover:text-bone/80 decoration-bone/20 underline underline-offset-2 transition-colors"
             href="https://unsplash.com?utm_source=alom_saunas&utm_medium=referral"
             rel="noreferrer"
             target="_blank"
