@@ -18,10 +18,10 @@ const ICONS: Record<IconName, React.ReactNode> = {
       <path d="M5 8.5V17h10V8.5" />
     </>
   ),
-  envelope: (
+  compass: (
     <>
-      <rect height="10" rx="1.2" width="15" x="2.5" y="5" />
-      <path d="m3 6 7 5.5L17 6" />
+      <circle cx="10" cy="4" r="1.6" />
+      <path d="M9.2 5.4 5 17M10.8 5.4 15 17M6.6 12.6h6.8" />
     </>
   ),
 };

@@ -6,7 +6,7 @@
  * checklist in README.md; none of them should survive to production.
  */
 
-export type ProductId = 'sauna' | 'steam' | 'ice' | 'gym';
+export type ProductId = 'sauna' | 'steam' | 'wellness';
 
 export type SigilName = 'fire' | 'steam' | 'ice' | 'gym';
 
@@ -18,7 +18,9 @@ export type Product = {
   background: string;
   borderColor: string;
   heading: string;
-  body: string;
+  body: string[];
+  /** Short closing line, set in the serif below the body. */
+  closing: string;
   cta: string;
   /** Which side the photograph sits on at desktop width. */
   imageSide: 'left' | 'right';
@@ -30,30 +32,31 @@ export type Product = {
 
 export const SITE = {
   name: 'Álom Saunas',
-  title: 'Álom Saunas — Bespoke Saunas, Steam Rooms & Cold Plunges | England',
+  title: 'Álom Saunas — Bespoke Saunas, Steam Rooms & Wellness Spaces | UK',
   description:
-    'Álom designs and builds bespoke saunas, steam rooms, cold plunges and private gyms for homes across England. One property, one client, one design — every commission begins with a site visit.',
-  ogTitle: 'Álom Saunas — Heat, as it was dreamt.',
+    'Álom designs and builds bespoke saunas, steam rooms and wellness spaces across the UK, designed around your home, your space and how you want to use it. Every project starts with a site visit.',
+  ogTitle: 'Álom Saunas — Nothing we build exists twice.',
   ogDescription:
-    'Bespoke saunas, steam rooms and cold plunges, designed and built for private homes across England.',
+    'Bespoke saunas, steam rooms and wellness spaces, designed and built across the UK.',
   email: 'hello@alomsaunas.co.uk',
   phone: '+44 (0)100 000 0000',
   phoneHref: 'tel:+441000000000',
   phoneNote: 'Placeholder number — replace before launch.',
-  footer: '© 2026 Álom Saunas · Crafted in England',
+  footer: '© 2026 Álom Saunas · Based in Yorkshire',
+  areaServed: 'United Kingdom',
 };
 
 export const NAV_LINKS = [
   { label: 'The craft', href: '#craft' },
   { label: 'Our work', href: '#creations' },
-  { label: 'Case studies', href: '#work' },
-  { label: 'Testimonials', href: '#voices' },
+  { label: 'Process', href: '#process' },
+  { label: 'Aftercare', href: '#aftercare' },
 ];
 
 export const HERO = {
-  eyebrow: 'Nothing we build exists twice',
-  heading: 'Heat, as it was dreamt.',
-  body: 'Saunas, steam rooms, ice baths and gyms — each one drawn for a single site and built by hand for a single client. There is no catalogue.',
+  eyebrow: 'Saunas, Steam, Wellness Spaces',
+  heading: 'Nothing we build exists twice',
+  body: 'Bespoke saunas, steam rooms, and wellness spaces, designed around your home, your space, and how you want to use it.',
   primaryCta: { label: 'Discuss your project', href: '#enquire' },
   secondaryCta: { label: 'Learn more', href: '#story' },
   scrollCue: 'Scroll',
@@ -89,44 +92,53 @@ export const HERO_SLIDES = [
 ];
 
 export const TRUST_ITEMS = [
-  { icon: 'flame' as const, label: 'Twenty years of craft' },
-  { icon: 'pin' as const, label: 'England-wide delivery' },
-  { icon: 'house' as const, label: 'Every commission begins with a visit' },
-  { icon: 'envelope' as const, label: 'Personal reply within one working day' },
+  { icon: 'house' as const, label: 'Designed for the space' },
+  { icon: 'flame' as const, label: 'Designed & built' },
+  { icon: 'compass' as const, label: 'Technical experience' },
+  { icon: 'pin' as const, label: 'Nationwide service' },
 ];
 
 export const STORY = {
   eyebrow: 'Our story',
-  heading: 'Álom is the Hungarian word for dream. It is also where we began.',
+  heading: 'The idea behind Álom is simple: creating spaces that people genuinely want to use.',
   columnOne: [
-    'Our founder grew up with the sauna as a weekly ritual — the walk through cold air, the door pulling shut, the family falling quiet as the stones hissed. When he settled in England, he couldn’t find that feeling anywhere. So he built it, in his own garden, with his own hands.',
-    'Neighbours asked. Then friends of neighbours. What began as one room became a workshop, then a small company of joiners, stonemasons and engineers who believe heat and cold are things worth doing properly.',
+    'Our background is in the design of swimming pools and wellness environments, where the technical side of a project is just as important as how it looks. That experience naturally led us into saunas, steam rooms and wellness spaces.',
   ],
   columnTwo: [
-    'Twenty years on, we still work the same way: one commission at a time, one client at a time, every joint cut by someone whose name you’ll know. We remain family-run, deliberately small, and quietly obsessed.',
+    'We approach them in much the same way — starting with the building, understanding how the space will be used, and designing the systems, materials and details around it.',
   ],
-  pullLine: 'A dream, built to hold heat.',
+  pullLine: 'The finished room should feel simple. Getting it right isn’t.',
+};
+
+export const LONG_STORY = {
+  eyebrow: 'The long story',
+  heading: 'A sauna can look beautiful and still be badly designed.',
+  columnOne: [
+    'Ventilation, insulation, heater sizing, moisture, drainage, electrical requirements, materials and access all need to be considered before construction starts.',
+    'That’s where our background matters.',
+  ],
+  columnTwo: [
+    'We don’t see the sauna as an isolated product. We see it as another room within the building — one that happens to operate at a very different temperature and humidity.',
+  ],
+  pullLine: 'Good design considers all of it.',
 };
 
 export const CRAFT = {
   eyebrow: 'The craft',
-  heading: 'Built once, by hand, for you alone.',
+  heading: 'Built specifically for the space.',
   body: [
-    'Every Álom commission begins as a conversation and ends as a room you will return to for decades. We work in thermo-aspen, western red cedar and stone — materials chosen for how they hold heat, and how they hold up to it.',
-    'Nothing we build exists twice. There is no catalogue, no price list — only your site, your ritual, and a design drawn from both.',
+    'Every project starts with a site visit and a conversation about what you want the space to do.',
+    'We then develop the layout, materials, heating, lighting, ventilation and details around the building.',
+    'Some projects are compact. Others become complete wellness environments.',
+    'Either way, the principle is the same: design it properly before we build it.',
   ],
   image: '/images/craft-hands.webp',
   imageAlt: 'A joiner’s hands working a length of timber',
-  materials: [
-    { name: 'Thermo-aspen', role: 'Interiors & benching' },
-    { name: 'Red cedar', role: 'Cladding & exteriors' },
-    { name: 'Natural stone', role: 'Heat & cold work' },
-  ],
 };
 
 export const CREATIONS_INTRO = {
   eyebrow: 'Our work',
-  heading: 'Four ways to shape your ritual.',
+  heading: 'What we build',
 };
 
 export const PRODUCTS: Product[] = [
@@ -138,7 +150,12 @@ export const PRODUCTS: Product[] = [
     background: 'var(--color-tint-sauna)',
     borderColor: 'transparent',
     heading: 'Saunas',
-    body: 'Dry heat, soft light, the quiet tick of warming timber. Garden rooms, indoor suites and lakeside retreats — wood-fired or electric, each tuned to how you like your heat.',
+    body: [
+      'From compact indoor rooms to dedicated garden buildings, we design saunas around the space available and the way you want to use them.',
+      'Electric or wood-fired heating, feature lighting, natural stone, glazing and detailed timberwork can all be brought together into one considered space.',
+      'We take care of the design, technical requirements and installation.',
+    ],
+    closing: 'The important thing isn’t just making the room hot. It’s making the whole room work.',
     cta: 'Commission a sauna',
     imageSide: 'left',
     image: '/images/creation-sauna.webp',
@@ -153,7 +170,12 @@ export const PRODUCTS: Product[] = [
     background: 'var(--color-tint-steam)',
     borderColor: 'rgb(158 74 56 / 0.3)',
     heading: 'Steam rooms',
-    body: 'Warmth you can hold in your hands. Tiled and stone steam rooms with sculpted seating, aromatherapy and light that moves like the vapour itself.',
+    body: [
+      'A steam room needs to be designed differently from a conventional bathroom. Waterproofing, insulation, ventilation, drainage, steam generation, lighting and finishes all need to work together.',
+      'We design steam rooms from the inside out, considering the technical requirements alongside the architecture and finishes.',
+      'From compact residential rooms to larger wellness suites, every element is designed around the space.',
+    ],
+    closing: 'Beautiful on the surface. Properly engineered underneath.',
     cta: 'Commission a steam room',
     imageSide: 'right',
     image: '/images/creation-steam.webp',
@@ -161,34 +183,27 @@ export const PRODUCTS: Product[] = [
     enquiryLabel: 'Steam room',
   },
   {
-    id: 'ice',
+    id: 'wellness',
     numeral: '03',
     sigil: 'ice',
     accent: 'var(--color-stone-blue)',
     background: 'var(--color-tint-ice)',
     borderColor: 'rgb(110 140 160 / 0.4)',
-    heading: 'Ice baths',
-    body: 'The sharp intake of breath, then clarity. Chilled plunge pools and stone-clad cold baths, engineered to hold their temperature and designed to belong beside the heat.',
-    cta: 'Commission an ice bath',
+    heading: 'Wellness spaces',
+    body: [
+      'A wellness space is about more than any single piece of equipment.',
+      'We design spaces that bring together elements such as saunas, steam rooms, cold-water immersion, showers, gyms and relaxation areas, creating a space that works as a whole rather than a collection of separate products.',
+      'We can incorporate specialist equipment from trusted manufacturers, while taking care of the surrounding design, layout, finishes, services and installation.',
+      'Whether it’s a dedicated room within a private home, a garden wellness space, a hotel, gym or larger commercial facility, we design the environment around how it will actually be used.',
+    ],
+    closing: 'The equipment is important. How everything works together is what makes the space.',
+    cta: 'Commission a wellness space',
     imageSide: 'left',
-    image: '/images/creation-icebath.webp',
-    imageAlt: 'Cold plunge pool with a timber surround',
-    enquiryLabel: 'Cold plunge',
-  },
-  {
-    id: 'gym',
-    numeral: '04',
-    sigil: 'gym',
-    accent: 'var(--color-olive)',
-    background: 'var(--color-tint-gym)',
-    borderColor: 'rgb(111 132 101 / 0.4)',
-    heading: 'Gyms',
-    body: 'Strength before stillness. Private gyms in timber and stone, designed as one ritual with your heat and cold — train, plunge, warm, rest.',
-    cta: 'Commission a gym',
-    imageSide: 'right',
-    image: '/images/creation-gym.webp',
-    imageAlt: 'Private gym finished in timber and stone',
-    enquiryLabel: 'Gym',
+    // Unsplash photo by Andreas Andreas Conrad (unsplash.com/@frontrowsociety_net),
+    // free under the Unsplash licence. Placeholder until project photography exists.
+    image: '/images/creation-wellness.webp',
+    imageAlt: 'Timber-lined relaxation lounge with loungers and a stone floor',
+    enquiryLabel: 'Wellness space',
   },
 ];
 
@@ -226,31 +241,43 @@ export const CASE_STUDIES = {
 
 export const PROCESS = {
   eyebrow: 'The process',
-  heading: 'Four unhurried steps, from first note to first heat.',
+  heading: 'From first conversation to commissioning.',
   steps: [
     {
       numeral: '01',
       accent: 'var(--color-copper)',
       name: 'Enquiry',
-      body: 'A note from you — the space you have, the seasons you use it in, the ritual you are after. We answer personally, usually within the day.',
+      body: 'Tell us what you’re thinking about. Send us a few details about the space, where you are, what you’d like to build and, if you have them, some photographs or drawings. We’ll come back to you, discuss the project and decide whether we’re the right fit.',
+      closing: null,
     },
     {
       numeral: '02',
       accent: 'var(--color-terracotta)',
       name: 'Conversation',
-      body: 'We come to the site and mostly listen. Sun, wind, water and privacy shape the design far more than any catalogue could.',
+      body: 'We visit the property before we develop the design. We’ll look at access, structure, services, orientation, privacy and the surrounding space, as well as listening to what you actually want from the project.',
+      closing: 'The site tells us things a photograph can’t.',
     },
     {
       numeral: '03',
       accent: 'var(--color-stone-blue)',
-      name: 'Plans',
-      body: 'Drawings, timber samples and stone in your hands, refined together until the room feels inevitable rather than chosen.',
+      name: 'Design',
+      body: 'We develop the layout, materials, finishes, heating, lighting and technical requirements together. You’ll see the design before construction begins, with drawings and material samples used to resolve the important details.',
+      closing: 'Nothing goes to site until we know what we’re building.',
     },
     {
       numeral: '04',
       accent: 'var(--color-olive)',
-      name: 'Bespoke build',
-      body: 'Cut, joined and installed by the team who drew it. We stay for the first heat — then it stops being ours.',
+      name: 'Build',
+      body: 'Once the design is agreed, construction begins. We coordinate the installation, specialist trades and technical elements needed to complete the space. The project is tested and commissioned before handover, so you know how everything works before we leave.',
+      closing: null,
+    },
+    {
+      numeral: '05',
+      accent: 'var(--color-copper-dark)',
+      name: 'Commission & aftercare',
+      // Drafted from the aftercare copy: the copy deck has no body for this step yet.
+      body: 'Every system is tested and commissioned before handover, and we walk you through how it all works. After that, we offer ongoing servicing and aftercare for everything we install.',
+      closing: null,
     },
   ],
 };
@@ -262,36 +289,45 @@ export const FAQ = {
     {
       question: 'Where do you work?',
       answer:
-        'England-wide. We visit every site in person before design begins, wherever the property is.',
+        'We work throughout the UK. We’re based in Yorkshire and travel for projects where the scope and location make sense. Every project starts with a site visit.',
     },
     {
-      question: 'What kinds of property do you serve?',
+      question: 'What kinds of property do you work on?',
       answer:
-        'Private homes — gardens, terraces, basements and new builds. Every design is shaped around the property we’re given.',
+        'From private homes and garden buildings to hotels, gyms, spas and commercial wellness spaces. We work with homeowners, architects, designers and developers to create saunas, steam rooms and wellness environments for a wide range of properties. Every project starts with the same principle: understand the space, then design around it.',
     },
     {
-      question: 'What is a typical timeline?',
+      question: 'How long does a project take?',
       answer:
-        'Most commissions run from initial consultation to first heat in [X to Y weeks], depending on scope and any groundwork required.',
+        'Every project is different. A straightforward sauna may take several weeks from agreed design to completion, while larger wellness spaces can take considerably longer. We’ll give you a realistic programme once we understand the scope and the work required at your property.',
     },
     {
-      question: 'Do you manage groundwork, electrics and planning?',
+      question: 'Do you handle groundwork, electrics and planning?',
       answer:
-        'Yes — we coordinate groundwork, electrical connection and any planning requirements as part of the build, so you deal with one team throughout.',
+        'We can coordinate the specialist work required as part of the project, including groundworks, electrical connections and other building work. Where specialist contractors are required, we’ll coordinate them as part of the wider programme. Planning requirements are considered at the design stage and, where required, we can assist with the relevant applications and information.',
     },
     {
-      question: 'What warranty and aftercare are included?',
+      question: 'Is there a minimum budget?',
       answer:
-        'Every build carries a structural warranty, and we remain on call for servicing and aftercare once your space is handed over. [Confirm exact terms before publishing.]',
-    },
-    {
-      question: 'Is there a minimum project budget?',
-      answer:
-        'Most commissions begin from [£XX,XXX]. Every quote is shaped by your site and specification — tell us your budget and we’ll be direct about what it can achieve.',
+        'Our projects are individually designed and priced, but most bespoke installations begin from around [£XX,XXX]. If you already have a budget in mind, tell us. We’ll be straightforward about what can be achieved within it.',
     },
   ],
 };
 
+export const AFTERCARE = {
+  eyebrow: 'Servicing & aftercare',
+  heading: 'We don’t just build it and walk away.',
+  columnOne: [
+    'A sauna or wellness space is designed to be used, and like any other part of your home, the equipment needs looking after.',
+    'We offer ongoing servicing and aftercare for the systems we install, from sauna heaters and controls to steam generators, ventilation and cold-water equipment.',
+  ],
+  columnTwo: [
+    'We’ll also provide the information you need to look after the space properly, including operating guidance, maintenance requirements and recommended servicing intervals.',
+  ],
+  pullLine: 'If something needs attention, you can come back to us.',
+};
+
+/** Not shown on the page until real, permissioned quotes are in. */
 export const TESTIMONIALS = {
   eyebrow: 'Testimonials',
   items: [
@@ -316,8 +352,12 @@ export const ENQUIRE = {
   nationwideEyebrow: 'Nationwide',
   nationwideLine: 'Wherever you are in the UK, that is where we build.',
   eyebrow: 'Enquire',
-  heading: 'Begin with a conversation.',
-  body: 'Tell us a little about the space you have and the ritual you want. We reply personally, usually within a day, and every commission starts with a visit.',
+  heading: 'Do you have a project in mind?',
+  body: [
+    'Tell us a little about the property, what you’re hoping to create and where you’re up to with the project.',
+    'If you have drawings, photographs or inspiration, send them over too.',
+    'We’ll take a look, come back to you and, if it looks like a good fit, arrange a conversation or site visit.',
+  ],
   submitLabel: 'Send enquiry',
   errorMessage: 'Please complete the required fields above.',
   successHeading: 'Thank you.',

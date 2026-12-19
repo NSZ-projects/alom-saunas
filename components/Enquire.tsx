@@ -22,7 +22,13 @@ export const Enquire = () => (
           <h2 className="mt-6 font-serif text-[clamp(26px,2.4vw,34px)] leading-tight font-normal">
             {ENQUIRE.heading}
           </h2>
-          <p className="text-ink/70 mt-6 max-w-[46ch] text-base leading-[1.9]">{ENQUIRE.body}</p>
+          <div className="mt-6 flex max-w-[46ch] flex-col gap-4">
+            {ENQUIRE.body.map((paragraph) => (
+              <p className="text-ink/70 text-base leading-[1.9]" key={paragraph}>
+                {paragraph}
+              </p>
+            ))}
+          </div>
 
           <div className="mt-8 flex flex-col gap-2 text-[15px]">
             <a href={`mailto:${SITE.email}`}>{SITE.email}</a>

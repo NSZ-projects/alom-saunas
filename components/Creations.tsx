@@ -1,12 +1,7 @@
 import { ProductSection } from '@/components/ProductSection';
 import { CREATIONS_INTRO, PRODUCTS } from '@/content/site';
 
-const RULE_COLORS = [
-  'var(--color-copper)',
-  'var(--color-terracotta)',
-  'var(--color-stone-blue)',
-  'var(--color-olive)',
-];
+const RULE_COLORS = PRODUCTS.map(({ accent }) => accent);
 
 const [lead, ...rest] = PRODUCTS;
 

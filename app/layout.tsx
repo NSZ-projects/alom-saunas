@@ -51,7 +51,7 @@ const jsonLd = {
   description: SITE.description,
   url: siteUrl,
   email: SITE.email,
-  areaServed: 'England',
+  areaServed: SITE.areaServed,
   address: { '@type': 'PostalAddress', addressCountry: 'GB' },
 };
 

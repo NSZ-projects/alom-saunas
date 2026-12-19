@@ -1,13 +1,14 @@
+import { Aftercare } from '@/components/Aftercare';
 import { CaseStudies } from '@/components/CaseStudies';
 import { Craft } from '@/components/Craft';
 import { Creations } from '@/components/Creations';
 import { Enquire } from '@/components/Enquire';
 import { Faq } from '@/components/Faq';
 import { HeroImmersive } from '@/components/HeroImmersive';
+import { LongStory } from '@/components/LongStory';
 import { Process } from '@/components/Process';
 import { ScrollEffects } from '@/components/ScrollEffects';
 import { Story } from '@/components/Story';
-import { Testimonials } from '@/components/Testimonials';
 import { TrustBar } from '@/components/TrustBar';
 
 const Home = () => (
@@ -16,12 +17,13 @@ const Home = () => (
     <HeroImmersive />
     <TrustBar />
     <Story />
+    <LongStory />
     <Craft />
     <Creations />
     <CaseStudies />
     <Process />
     <Faq />
-    <Testimonials />
+    <Aftercare />
     <Enquire />
   </main>
 );

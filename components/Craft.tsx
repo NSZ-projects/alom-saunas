@@ -28,15 +28,6 @@ export const Craft = () => (
             </p>
           ))}
         </div>
-
-        <dl className="border-ink/14 mt-9 flex flex-wrap gap-x-10 gap-y-6 border-t pt-7">
-          {CRAFT.materials.map(({ name, role }) => (
-            <div key={name}>
-              <dt className="font-serif text-lg">{name}</dt>
-              <dd className="text-ink/55 mt-1 text-[13px] leading-relaxed">{role}</dd>
-            </div>
-          ))}
-        </dl>
       </div>
     </div>
   </section>

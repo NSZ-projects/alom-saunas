@@ -36,7 +36,14 @@ export const ProductSection = ({ lead = false, product }: ProductSectionProps) =
         </span>
       </div>
       <h3 className="mt-5 font-serif text-[34px] leading-tight font-normal">{product.heading}</h3>
-      <p className="text-ink/70 mt-5 max-w-[46ch] text-[15px] leading-[1.9]">{product.body}</p>
+      <div className="mt-5 flex max-w-[46ch] flex-col gap-4">
+        {product.body.map((paragraph) => (
+          <p className="text-ink/70 text-[15px] leading-[1.9]" key={paragraph}>
+            {paragraph}
+          </p>
+        ))}
+      </div>
+      <p className="mt-6 max-w-[40ch] font-serif text-[19px] leading-[1.5]">{product.closing}</p>
       <ProductCta accent={product.accent} enquiryLabel={product.enquiryLabel} label={product.cta} />
     </div>
   );
