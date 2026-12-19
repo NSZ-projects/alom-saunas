@@ -166,9 +166,9 @@ export const PRODUCTS: Product[] = [
     id: 'steam',
     numeral: '02',
     sigil: 'steam',
-    accent: 'var(--color-terracotta)',
-    background: 'var(--color-tint-steam)',
-    borderColor: 'rgb(158 74 56 / 0.3)',
+    accent: 'var(--color-stone-blue)',
+    background: 'var(--color-tint-ice)',
+    borderColor: 'rgb(110 140 160 / 0.4)',
     heading: 'Steam rooms',
     body: [
       'A steam room needs to be designed differently from a conventional bathroom. Waterproofing, insulation, ventilation, drainage, steam generation, lighting and finishes all need to work together.',

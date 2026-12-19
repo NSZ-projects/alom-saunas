@@ -7,16 +7,16 @@
    ───────────────────────────────────────────────────────────────────────── */
 @theme {
   /* Neutrals and surfaces */
-  --color-bone: #f7f5f0;
+  --color-bone: #f4f0e8; /* brand cream, from the brand guide sheets */
   --color-ink: #1e1e1e;
   --color-stone: #eae7e3;
   --color-linen: #f1ece3;
 
   /* Product-family tinted section backgrounds */
-  --color-tint-sauna: #f8f2eb;
-  --color-tint-steam: #f7efeb;
-  --color-tint-ice: #edf1f3;
-  --color-tint-gym: #eff2ec;
+  --color-tint-sauna: #efe3d4;
+  --color-tint-steam: #eedcd3;
+  --color-tint-ice: #dfe7eb;
+  --color-tint-gym: #e3e7dc;
 
   /* Accents */
   --color-copper: #b46a4c;

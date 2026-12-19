@@ -52,7 +52,7 @@ export const ProductSection = ({ lead = false, product }: ProductSectionProps) =
 
   return (
     <Wrapper
-      className={lead ? '' : 'section-short'}
+      className={`relative overflow-hidden ${lead ? '' : 'section-short'}`}
       id={`creation-${product.id}`}
       style={
         lead
@@ -60,7 +60,16 @@ export const ProductSection = ({ lead = false, product }: ProductSectionProps) =
           : { background: product.background, borderTop: `1px solid ${product.borderColor}` }
       }
     >
-      <div className="shell auto-grid items-center gap-[clamp(32px,5vw,64px)]">
+      {/* Brand sigil as a watermark (guide: 4–12% opacity), on the side away from the photo. */}
+      <div
+        aria-hidden
+        className={`pointer-events-none absolute top-1/2 -translate-y-1/2 opacity-[0.08] max-[760px]:hidden ${
+          product.imageSide === 'left' ? '-right-16' : '-left-16'
+        }`}
+      >
+        <Sigil color={product.accent} name={product.sigil} size={420} />
+      </div>
+      <div className="shell auto-grid relative items-center gap-[clamp(32px,5vw,64px)]">
         {product.imageSide === 'left' ? (
           <>
             {media}

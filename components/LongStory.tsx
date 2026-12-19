@@ -1,7 +1,7 @@
 import { LONG_STORY } from '@/content/site';
 
 export const LongStory = () => (
-  <section className="section bg-linen" id="long-story">
+  <section className="section bg-birch" id="long-story">
     <div className="shell-narrow">
       <div data-reveal>
         <p className="eyebrow text-copper">{LONG_STORY.eyebrow}</p>
@@ -11,18 +11,18 @@ export const LongStory = () => (
       <div className="auto-grid mt-14 gap-[clamp(36px,5vw,72px)]" data-reveal>
         <div className="flex flex-col gap-6">
           {LONG_STORY.columnOne.map((paragraph) => (
-            <p className="text-ink/70 text-base leading-[1.95]" key={paragraph}>
+            <p className="text-ink/80 text-base leading-[1.95]" key={paragraph}>
               {paragraph}
             </p>
           ))}
         </div>
         <div className="flex flex-col gap-8">
           {LONG_STORY.columnTwo.map((paragraph) => (
-            <p className="text-ink/70 text-base leading-[1.95]" key={paragraph}>
+            <p className="text-ink/80 text-base leading-[1.95]" key={paragraph}>
               {paragraph}
             </p>
           ))}
-          <p className="text-copper font-serif text-[19px]">{LONG_STORY.pullLine}</p>
+          <p className="text-terracotta font-serif text-[19px]">{LONG_STORY.pullLine}</p>
         </div>
       </div>
     </div>
