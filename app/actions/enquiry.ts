@@ -52,8 +52,8 @@ export const submitEnquiry = async (
   if (!isValidEnquiry(enquiry)) return INVALID;
 
   const subject = enquiry.product
-    ? `Enquiry — ${enquiry.product} — ${enquiry.name}`
-    : `Enquiry — ${enquiry.name}`;
+    ? `Enquiry: ${enquiry.product} | ${enquiry.name}`
+    : `Enquiry: ${enquiry.name}`;
 
   return (await send(subject, formatEnquiry(enquiry))) ? SUCCESS : FAILED;
 };

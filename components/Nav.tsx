@@ -46,7 +46,7 @@ export const Nav = () => {
         }}
       >
         <Link
-          aria-label="Álom Saunas — back to top"
+          aria-label="Álom Saunas, back to top"
           className="block w-[132px] max-[760px]:w-[84px]"
           href="/#top"
         >

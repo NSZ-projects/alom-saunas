@@ -73,7 +73,7 @@ export const EnquiryForm = () => {
           name="message"
           placeholder={
             selectedProduct
-              ? `Tell us about your ${selectedProduct.toLowerCase()} project…`
+              ? `Tell us about the property and the ${selectedProduct.toLowerCase()} you have in mind.`
               : ENQUIRE.placeholder
           }
           required

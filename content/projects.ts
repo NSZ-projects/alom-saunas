@@ -13,13 +13,14 @@ export interface GalleryPhoto extends ProjectPhoto {
 export interface Project {
   /** Opens the project modal at /#project-<slug>. */
   slug: string;
-  name: string;
+  /** The type of space, e.g. "Garden sauna" or "Basement steam room". Projects have no names. */
+  title: string;
+  /** Optional: leave empty to hide the location · year line. */
   location: string;
   year: string;
   /** One line for the homepage card. */
   summary: string;
   body: string[];
-  materials: string;
   cover: ProjectPhoto;
   gallery: GalleryPhoto[];
 }
@@ -28,41 +29,19 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     slug: 'wellness-suite',
-    name: '[Project name]',
-    location: '[LOCATION]',
-    year: '[YEAR]',
-    summary: 'A private wellness suite with a timber sauna, steam room and shower.',
+    title: 'Private wellness suite',
+    location: '',
+    year: '',
+    summary: 'A timber sauna, steam room and shower, designed and built as one room.',
     body: [
-      'A private wellness suite with a timber sauna, a mosaic-tiled steam room and a shower, designed and built by us from the stud framing up.',
+      'A timber sauna, a mosaic-tiled steam room and a shower, brought together in one private suite. We designed it and built it from the stud framing up.',
     ],
-    materials:
-      'Timber-lined sauna with backlit benches, mosaic tile, brushed-brass fittings, frameless glass and large-format stone-effect floor tiles.',
     cover: {
       src: '/images/work/case-suite.jpg',
       alt: 'The finished suite: steam room, mosaic shower and glass-fronted timber sauna side by side',
     },
     gallery: [
-      {
-        src: '/images/work/sauna.jpg',
-        width: 810,
-        height: 1013,
-        alt: 'The timber sauna with backlit tiered benches and a black electric heater',
-        caption: 'Sauna',
-      },
-      {
-        src: '/images/work/gallery-lounge.jpg',
-        width: 1800,
-        height: 1350,
-        alt: 'The lounge and sauna seen through the glass wall, with a dining table, chairs and a basin',
-        caption: 'Lounge and sauna',
-      },
-      {
-        src: '/images/work/steam.jpg',
-        width: 1150,
-        height: 1437,
-        alt: 'Mosaic-tiled steam room with an L-shaped bench, brass fittings and a frameless glass door',
-        caption: 'Steam room',
-      },
+      /* Chronological: framing, fit-out, then the finished rooms. */
       {
         src: '/images/work/gallery-framing.jpg',
         width: 1800,
@@ -75,7 +54,7 @@ export const PROJECTS: Project[] = [
         width: 934,
         height: 1168,
         alt: 'The mosaic-tiled steam room and bench before the glass went in',
-        caption: 'Steam room, before glazing',
+        caption: 'Steam room, before the glass',
       },
       {
         src: '/images/work/case-sauna-fitout.jpg',
@@ -83,6 +62,27 @@ export const PROJECTS: Project[] = [
         height: 1575,
         alt: 'The timber sauna during fit-out, before the heater was installed',
         caption: 'Sauna fit-out',
+      },
+      {
+        src: '/images/work/sauna.jpg',
+        width: 810,
+        height: 1013,
+        alt: 'The timber sauna with backlit tiered benches and a black electric heater',
+        caption: 'Sauna',
+      },
+      {
+        src: '/images/work/steam.jpg',
+        width: 1150,
+        height: 1437,
+        alt: 'Mosaic-tiled steam room with an L-shaped bench, brass fittings and a frameless glass door',
+        caption: 'Steam room',
+      },
+      {
+        src: '/images/work/gallery-lounge.jpg',
+        width: 1800,
+        height: 1350,
+        alt: 'The lounge and sauna seen through the glass wall, with a dining table, chairs and a basin',
+        caption: 'Lounge and sauna',
       },
     ],
   },

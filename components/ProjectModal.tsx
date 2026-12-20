@@ -115,28 +115,24 @@ export const ProjectModal = () => {
           </div>
 
           <div className="px-[clamp(20px,4vw,48px)] pt-[clamp(28px,4vw,44px)] pb-[clamp(36px,5vw,56px)]">
-            <p className="text-ink/50 text-[11px] tracking-[0.2em] uppercase">
-              {project.location} · {project.year}
-            </p>
+            {project.location && project.year && (
+              <p className="text-ink/50 mb-3 text-[11px] tracking-[0.2em] uppercase">
+                {project.location} · {project.year}
+              </p>
+            )}
             <h2
-              className="mt-3 font-serif text-[clamp(28px,3vw,40px)] leading-tight font-normal"
+              className="font-serif text-[clamp(28px,3vw,40px)] leading-tight font-normal"
               id="project-modal-title"
             >
-              {project.name}
+              {project.title}
             </h2>
 
-            <div className="auto-grid mt-6 gap-[clamp(24px,4vw,48px)]">
-              <div className="flex flex-col gap-4">
-                {project.body.map((paragraph) => (
-                  <p className="text-ink/80 text-[15px] leading-[1.9]" key={paragraph}>
-                    {paragraph}
-                  </p>
-                ))}
-              </div>
-              <div>
-                <p className="eyebrow text-copper">Materials</p>
-                <p className="text-ink/80 mt-3 text-[15px] leading-[1.9]">{project.materials}</p>
-              </div>
+            <div className="mt-6 flex max-w-[68ch] flex-col gap-4">
+              {project.body.map((paragraph) => (
+                <p className="text-ink/80 text-[15px] leading-[1.9]" key={paragraph}>
+                  {paragraph}
+                </p>
+              ))}
             </div>
 
             {project.gallery.length > 0 && (

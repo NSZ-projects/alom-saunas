@@ -7,16 +7,7 @@ export const Enquire = () => (
     id="enquire"
   >
     <div className="shell">
-      <div className="flex flex-col items-center text-center" data-reveal>
-        <p className="eyebrow text-copper">{ENQUIRE.nationwideEyebrow}</p>
-        {/* No measure cap — the line is meant to read as one, and only wraps on
-            the narrowest phones, where text-balance splits it evenly. */}
-        <p className="mt-5 font-serif text-[clamp(19px,1.8vw,25px)] leading-[1.4] text-balance">
-          {ENQUIRE.nationwideLine}
-        </p>
-      </div>
-
-      <div className="auto-grid mt-16 gap-[clamp(48px,6vw,80px)]" data-reveal>
+      <div className="auto-grid gap-[clamp(48px,6vw,80px)]" data-reveal>
         <div>
           <p className="eyebrow text-copper">{ENQUIRE.eyebrow}</p>
           <h2 className="mt-6 font-serif text-[clamp(26px,2.4vw,34px)] leading-tight font-normal">

@@ -32,10 +32,10 @@ export type Product = {
 
 export const SITE = {
   name: 'Álom Saunas',
-  title: 'Álom Saunas — Bespoke Saunas, Steam Rooms & Wellness Spaces | UK',
+  title: 'Álom Saunas | Bespoke Saunas, Steam Rooms & Wellness Spaces | UK',
   description:
     'Álom designs and builds bespoke saunas, steam rooms and wellness spaces across the UK, designed around your home, your space and how you want to use it. Every project starts with a site visit.',
-  ogTitle: 'Álom Saunas — Nothing we build exists twice.',
+  ogTitle: 'Álom Saunas | Nothing we build exists twice',
   ogDescription:
     'Bespoke saunas, steam rooms and wellness spaces, designed and built across the UK.',
   email: 'hello@alomsaunas.co.uk',
@@ -87,7 +87,7 @@ export const HERO_SLIDES = [
 
 export const TRUST_ITEMS = [
   { icon: 'house' as const, label: 'Designed for the space' },
-  { icon: 'flame' as const, label: 'Designed & built' },
+  { icon: 'flame' as const, label: 'Designed and built' },
   { icon: 'compass' as const, label: 'Technical experience' },
   { icon: 'pin' as const, label: 'Nationwide service' },
 ];
@@ -99,7 +99,7 @@ export const STORY = {
     'Our background is in the design of swimming pools and wellness environments, where the technical side of a project is just as important as how it looks. That experience naturally led us into saunas, steam rooms and wellness spaces.',
   ],
   columnTwo: [
-    'We approach them in much the same way — starting with the building, understanding how the space will be used, and designing the systems, materials and details around it.',
+    'We approach them in much the same way, starting with the building, understanding how the space will be used, and designing the systems, materials and details around it.',
   ],
   pullLine: 'The finished room should feel simple. Getting it right isn’t.',
 };
@@ -112,7 +112,7 @@ export const LONG_STORY = {
     'That’s where our background matters.',
   ],
   columnTwo: [
-    'We don’t see the sauna as an isolated product. We see it as another room within the building — one that happens to operate at a very different temperature and humidity.',
+    'We don’t see the sauna as an isolated product. We see it as another room within the building, one that happens to operate at a very different temperature and humidity.',
   ],
   pullLine: 'Good design considers all of it.',
 };
@@ -150,7 +150,7 @@ export const PRODUCTS: Product[] = [
       'We take care of the design, technical requirements and installation.',
     ],
     closing: 'The important thing isn’t just making the room hot. It’s making the whole room work.',
-    cta: 'Commission a sauna',
+    cta: 'Discuss a sauna',
     imageSide: 'left',
     image: '/images/work/sauna-wide.jpg',
     imageAlt: 'Our timber sauna with backlit tiered benches and a black electric heater',
@@ -170,7 +170,7 @@ export const PRODUCTS: Product[] = [
       'From compact residential rooms to larger wellness suites, every element is designed around the space.',
     ],
     closing: 'Beautiful on the surface. Properly engineered underneath.',
-    cta: 'Commission a steam room',
+    cta: 'Discuss a steam room',
     imageSide: 'right',
     image: '/images/work/steam-landscape.jpg',
     imageAlt:
@@ -192,7 +192,7 @@ export const PRODUCTS: Product[] = [
       'Whether it’s a dedicated room within a private home, a garden wellness space, a hotel, gym or larger commercial facility, we design the environment around how it will actually be used.',
     ],
     closing: 'The equipment is important. How everything works together is what makes the space.',
-    cta: 'Commission a wellness space',
+    cta: 'Discuss a wellness space',
     imageSide: 'left',
     /**
      * Stock stand-in until a finished client wellness space is photographed.
@@ -247,7 +247,7 @@ export const PROCESS = {
     {
       numeral: '05',
       accent: 'var(--color-copper-dark)',
-      name: 'Commission & aftercare',
+      name: 'Commission and aftercare',
       // Drafted from the aftercare copy: the copy deck has no body for this step yet.
       body: 'Every system is tested and commissioned before handover, and we walk you through how it all works. After that, we offer ongoing servicing and aftercare for everything we install.',
       closing: null,
@@ -265,22 +265,22 @@ export const FAQ = {
         'We work throughout the UK. We’re based in Yorkshire and travel for projects where the scope and location make sense. Every project starts with a site visit.',
     },
     {
-      question: 'What kinds of property do you work on?',
+      question: 'What kind of property?',
       answer:
         'From private homes and garden buildings to hotels, gyms, spas and commercial wellness spaces. We work with homeowners, architects, designers and developers to create saunas, steam rooms and wellness environments for a wide range of properties. Every project starts with the same principle: understand the space, then design around it.',
     },
     {
-      question: 'How long does a project take?',
+      question: 'Timeline',
       answer:
         'Every project is different. A straightforward sauna may take several weeks from agreed design to completion, while larger wellness spaces can take considerably longer. We’ll give you a realistic programme once we understand the scope and the work required at your property.',
     },
     {
-      question: 'Do you handle groundwork, electrics and planning?',
+      question: 'Groundwork, electrics and planning',
       answer:
         'We can coordinate the specialist work required as part of the project, including groundworks, electrical connections and other building work. Where specialist contractors are required, we’ll coordinate them as part of the wider programme. Planning requirements are considered at the design stage and, where required, we can assist with the relevant applications and information.',
     },
     {
-      question: 'Is there a minimum budget?',
+      question: 'Minimum budget',
       answer:
         'Our projects are individually designed and priced, but most bespoke installations begin from around [£XX,XXX]. If you already have a budget in mind, tell us. We’ll be straightforward about what can be achieved within it.',
     },
@@ -309,21 +309,19 @@ export const TESTIMONIALS = {
         '“It is the first room in the house that feels entirely ours. We use it every single evening, in every season.”',
       attribution: '[INITIALS] · THE COTSWOLDS · [DATE]',
       image: null,
-      imageAlt: 'Project photograph — with client permission',
+      imageAlt: 'Project photograph, with client permission',
     },
     {
       quote:
         '“They listened more than they spoke, then built something we couldn’t have imagined asking for.”',
       attribution: '[INITIALS] · NORTH YORKSHIRE · [DATE]',
       image: null,
-      imageAlt: 'Project photograph — with client permission',
+      imageAlt: 'Project photograph, with client permission',
     },
   ],
 };
 
 export const ENQUIRE = {
-  nationwideEyebrow: 'Nationwide',
-  nationwideLine: 'Wherever you are in the UK, that is where we build.',
   eyebrow: 'Enquire',
   heading: 'Do you have a project in mind?',
   body: [
@@ -332,26 +330,26 @@ export const ENQUIRE = {
     'We’ll take a look, come back to you and, if it looks like a good fit, arrange a conversation or site visit.',
   ],
   submitLabel: 'Send enquiry',
-  errorMessage: 'Please complete the required fields above.',
+  errorMessage: 'Please fill in the fields marked with a star.',
   successHeading: 'Thank you.',
-  successBody: 'Your enquiry is with us. Expect a personal reply within one working day.',
+  successBody: 'We’ve got your enquiry. We’ll take a look and come back to you.',
   consentLabel:
-    'I agree to Álom Saunas storing my details to respond to this enquiry, in line with our',
+    'I’m happy for Álom Saunas to keep my details so they can reply to this enquiry, as set out in the',
   consentLinkLabel: 'privacy policy',
-  placeholder: 'Tell us about your project…',
+  placeholder: 'Tell us about the property and what you have in mind.',
 };
 
 export const COOKIE_BANNER = {
   text: 'We use cookies to run this site. See our',
-  linkLabel: 'privacy & cookies policy',
-  accept: 'Accept',
+  linkLabel: 'privacy and cookies policy',
+  accept: 'OK',
   storageKey: 'alomCookieConsent',
 };
 
 export const PRIVACY = {
-  heading: 'Privacy & cookies',
+  heading: 'Privacy and cookies',
   body: [
     'We only use the details you give us to respond to your enquiry and, if your project goes ahead, to deliver it. We do not sell or share your information with third parties for marketing.',
-    '[Full privacy policy and cookie notice to be confirmed with legal counsel before launch — this is placeholder copy.]',
+    '[Full privacy policy and cookie notice to be confirmed with legal counsel before launch. This is placeholder copy.]',
   ],
 };

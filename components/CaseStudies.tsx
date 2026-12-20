@@ -34,11 +34,13 @@ export const CaseStudies = () => (
                   src={project.cover.src}
                 />
               </div>
-              <p className="text-ink/50 mt-5 text-[11px] tracking-[0.2em] uppercase">
-                {project.location} · {project.year}
-              </p>
-              <h3 className="mt-2 font-serif text-[22px] leading-snug font-normal">
-                {project.name}
+              {project.location && project.year && (
+                <p className="text-ink/50 mt-5 text-[11px] tracking-[0.2em] uppercase">
+                  {project.location} · {project.year}
+                </p>
+              )}
+              <h3 className="mt-5 font-serif text-[22px] leading-snug font-normal">
+                {project.title}
               </h3>
               <p className="text-ink/70 mt-2 text-sm leading-[1.8]">{project.summary}</p>
               <span className="text-copper border-copper mt-4 inline-block border-b pb-1 text-[11px] font-medium tracking-[0.22em] uppercase transition-opacity duration-[300ms] group-hover:opacity-70">
