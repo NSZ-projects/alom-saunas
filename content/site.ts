@@ -152,7 +152,7 @@ export const PRODUCTS: Product[] = [
     closing: 'The important thing isn’t just making the room hot. It’s making the whole room work.',
     cta: 'Commission a sauna',
     imageSide: 'left',
-    image: '/images/work/sauna.jpg',
+    image: '/images/work/sauna-wide.jpg',
     imageAlt: 'Our timber sauna with backlit tiered benches and a black electric heater',
     enquiryLabel: 'Sauna',
   },
@@ -172,9 +172,9 @@ export const PRODUCTS: Product[] = [
     closing: 'Beautiful on the surface. Properly engineered underneath.',
     cta: 'Commission a steam room',
     imageSide: 'right',
-    image: '/images/work/steam.jpg',
+    image: '/images/work/steam-landscape.jpg',
     imageAlt:
-      'Mosaic-tiled steam room with an L-shaped bench, brass fittings and a frameless glass door',
+      'Mosaic-tiled steam room with an L-shaped bench and brass shower, seen through its frameless glass door',
     enquiryLabel: 'Steam room',
   },
   {
@@ -194,8 +194,14 @@ export const PRODUCTS: Product[] = [
     closing: 'The equipment is important. How everything works together is what makes the space.',
     cta: 'Commission a wellness space',
     imageSide: 'left',
-    image: '/images/work/wellness-suite.jpg',
-    imageAlt: 'Wellness suite with a curved mosaic shower beside a glass-fronted timber sauna',
+    /**
+     * Stock stand-in until a finished client wellness space is photographed.
+     * Photo by HUUM on Unsplash (free Unsplash License):
+     * https://unsplash.com/photos/wooden-sauna-in-modern-bathroom-py7zIiCdLBg
+     */
+    image: '/images/wellness-huum.jpg',
+    imageAlt:
+      'Stone-tiled wellness room with a rain shower beside a glass-fronted timber sauna with backlit benches',
     enquiryLabel: 'Wellness space',
   },
 ];
