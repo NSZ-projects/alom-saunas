@@ -3,7 +3,7 @@ import { STORY } from '@/content/site';
 
 export const Story = () => (
   <section
-    className="bg-ink text-bone px-[clamp(24px,5vw,48px)] py-[clamp(64px,9vh,100px)]"
+    className="bg-ink text-bone px-[clamp(24px,5vw,48px)] py-[clamp(56px,5.6vw,84px)]"
     id="story"
   >
     <div className="shell-narrow">
@@ -16,7 +16,7 @@ export const Story = () => (
         {STORY.heading}
       </h2>
 
-      <div className="auto-grid mt-14 gap-[clamp(36px,5vw,72px)]" data-reveal>
+      <div className="auto-grid mt-10 gap-[clamp(36px,5vw,72px)] min-[760px]:mt-14" data-reveal>
         <div className="flex flex-col gap-6">
           {STORY.columnOne.map((paragraph) => (
             <p className="text-bone/72 text-base leading-[1.95]" key={paragraph}>

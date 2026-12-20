@@ -27,7 +27,7 @@ const ICONS: Record<IconName, React.ReactNode> = {
 };
 
 export const TrustBar = () => (
-  <section className="bg-ink text-bone px-[clamp(24px,5vw,48px)] py-[clamp(28px,3.6vh,40px)]">
+  <section className="bg-ink text-bone px-[clamp(24px,5vw,48px)] py-[clamp(24px,2.8vw,40px)]">
     {/* Four across when there is room, then two, then one — never a ragged three. */}
     <ul className="mx-auto grid max-w-[1100px] grid-cols-1 gap-x-[clamp(28px,4vw,56px)] gap-y-5 min-[600px]:grid-cols-2 min-[1080px]:grid-cols-4">
       {TRUST_ITEMS.map(({ icon, label }) => (

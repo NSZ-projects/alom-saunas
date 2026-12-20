@@ -16,7 +16,7 @@ const ROW_GAP = 48;
  * into the next one's, and draws in when the list reveals (see .timeline-seg).
  */
 export const Process = () => (
-  <section className="section border-ink/10 border-t" id="process">
+  <section className="section border-ink/10 border-t pb-[clamp(40px,4.4vw,72px)]" id="process">
     <div className="shell">
       <div data-reveal>
         <p className="eyebrow text-copper">{PROCESS.eyebrow}</p>
@@ -24,7 +24,7 @@ export const Process = () => (
       </div>
 
       <ol
-        className="mt-14 grid grid-cols-1 min-[1180px]:grid-cols-5"
+        className="mt-10 grid grid-cols-1 min-[760px]:mt-14 min-[1180px]:grid-cols-5"
         data-reveal
         style={{ columnGap: COL_GAP, rowGap: ROW_GAP } as CSSProperties}
       >
@@ -92,7 +92,7 @@ export const Process = () => (
                 />
               )}
 
-              <h3 className="font-serif text-[22px] leading-[40px] font-normal min-[1180px]:leading-snug">
+              <h3 className="pt-[7px] font-serif text-[22px] leading-[1.2] font-normal min-[1180px]:pt-0 min-[1180px]:leading-snug">
                 <span className="sr-only">Step {index + 1}: </span>
                 {name}
               </h3>

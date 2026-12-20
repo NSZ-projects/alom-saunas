@@ -3,7 +3,7 @@ import { ENQUIRE, SITE } from '@/content/site';
 
 export const Enquire = () => (
   <section
-    className="px-[clamp(24px,5vw,48px)] pt-[clamp(44px,5vh,60px)] pb-[clamp(88px,11vh,120px)]"
+    className="px-[clamp(24px,5vw,48px)] pt-[clamp(32px,3vw,48px)] pb-[clamp(56px,6.6vw,96px)]"
     id="enquire"
   >
     <div className="shell">
@@ -21,7 +21,7 @@ export const Enquire = () => (
             ))}
           </div>
 
-          <div className="mt-8 flex flex-col gap-2 text-[15px]">
+          <div className="mt-8 flex flex-col items-start gap-2 text-[15px]">
             <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
             <a href={SITE.phoneHref}>{SITE.phone}</a>
           </div>

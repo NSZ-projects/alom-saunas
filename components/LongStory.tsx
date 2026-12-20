@@ -8,7 +8,7 @@ export const LongStory = () => (
         <h2 className="display mt-6 max-w-[22ch]">{LONG_STORY.heading}</h2>
       </div>
 
-      <div className="auto-grid mt-14 gap-[clamp(36px,5vw,72px)]" data-reveal>
+      <div className="auto-grid mt-10 gap-[clamp(36px,5vw,72px)] min-[760px]:mt-14" data-reveal>
         <div className="flex flex-col gap-6">
           {LONG_STORY.columnOne.map((paragraph) => (
             <p className="text-ink/80 text-base leading-[1.95]" key={paragraph}>

@@ -1,7 +1,10 @@
 import { FAQ } from '@/content/site';
 
 export const Faq = () => (
-  <section className="section bg-linen" id="details">
+  <section
+    className="section bg-linen border-ink/10 border-t pt-[clamp(40px,4.4vw,72px)]"
+    id="details"
+  >
     {/* Narrower shell than the rest of the page: two columns of answers at this
         measure stay readable, where a 1320px shell would run too long. */}
     <div className="shell-narrow">
@@ -11,7 +14,7 @@ export const Faq = () => (
       </div>
 
       <dl
-        className="mt-14 grid grid-cols-1 gap-x-[clamp(36px,4vw,64px)] gap-y-[clamp(32px,4vh,44px)] min-[760px]:grid-cols-2"
+        className="mt-10 grid grid-cols-1 gap-x-[clamp(36px,4vw,64px)] gap-y-[clamp(28px,3vw,44px)] min-[760px]:mt-14 min-[760px]:grid-cols-2"
         data-reveal
       >
         {FAQ.items.map(({ answer, question }) => (

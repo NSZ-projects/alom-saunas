@@ -8,7 +8,7 @@ const [lead, ...rest] = PRODUCTS;
 export const Creations = () => (
   <>
     <section
-      className="bg-tint-sauna px-[clamp(24px,5vw,48px)] pt-[clamp(88px,11vh,120px)] pb-[clamp(52px,6vh,76px)]"
+      className="bg-tint-sauna px-[clamp(24px,5vw,48px)] pt-[clamp(56px,6.6vw,96px)] pb-[clamp(40px,3.6vw,56px)]"
       id="creations"
     >
       <div className="shell">
@@ -22,7 +22,7 @@ export const Creations = () => (
           </div>
         </div>
 
-        <div className="mt-16">
+        <div className="mt-10 min-[760px]:mt-16">
           <ProductSection lead product={lead} />
         </div>
       </div>
