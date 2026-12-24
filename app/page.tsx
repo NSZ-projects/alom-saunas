@@ -9,13 +9,11 @@ import { LongStory } from '@/components/LongStory';
 import { Process } from '@/components/Process';
 import { ScrollEffects } from '@/components/ScrollEffects';
 import { Story } from '@/components/Story';
-import { TrustBar } from '@/components/TrustBar';
 
 const Home = () => (
   <main id="top">
     <ScrollEffects />
     <HeroImmersive />
-    <TrustBar />
     <Story />
     <LongStory />
     <Craft />

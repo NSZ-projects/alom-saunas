@@ -85,13 +85,6 @@ export const HERO_SLIDES = [
   },
 ];
 
-export const TRUST_ITEMS = [
-  { icon: 'house' as const, label: 'Designed for the space' },
-  { icon: 'flame' as const, label: 'Designed and built' },
-  { icon: 'compass' as const, label: 'Technical experience' },
-  { icon: 'pin' as const, label: 'Nationwide service' },
-];
-
 export const STORY = {
   eyebrow: 'Our story',
   heading: 'The idea behind Álom is simple: creating spaces that people genuinely want to use.',
