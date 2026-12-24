@@ -126,8 +126,8 @@ export const CRAFT = {
     'Some projects are compact. Others become complete wellness environments.',
     'Either way, the principle is the same: design it properly before we build it.',
   ],
-  image: '/images/work/craft.jpg',
-  imageAlt: 'Timber stud framing and insulation boards going up for a sauna and steam room build',
+  image: '/images/work/craft-mosaic.jpg',
+  imageAlt: 'Mosaic tiles being set by hand on a curved shower wall',
 };
 
 export const CREATIONS_INTRO = {
@@ -152,8 +152,8 @@ export const PRODUCTS: Product[] = [
     closing: 'The important thing isn’t just making the room hot. It’s making the whole room work.',
     cta: 'Discuss a sauna',
     imageSide: 'left',
-    image: '/images/work/sauna-wide.jpg',
-    imageAlt: 'Our timber sauna with backlit tiered benches and a black electric heater',
+    image: '/images/work/sauna-landscape.jpg',
+    imageAlt: 'Our timber sauna with lit tiered benches and a black electric heater',
     enquiryLabel: 'Sauna',
   },
   {
