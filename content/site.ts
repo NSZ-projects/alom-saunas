@@ -152,8 +152,13 @@ export const PRODUCTS: Product[] = [
     closing: 'The important thing isn’t just making the room hot. It’s making the whole room work.',
     cta: 'Discuss a sauna',
     imageSide: 'left',
-    image: '/images/work/sauna-landscape.jpg',
-    imageAlt: 'Our timber sauna with lit tiered benches and a black electric heater',
+    /**
+     * Stock photo by Auroom Wellness on Unsplash (free Unsplash License):
+     * https://unsplash.com/photos/interior-of-a-modern-wooden-sauna-with-stone-heater-acIfmclr0fA
+     */
+    image: '/images/sauna-auroom.jpg',
+    imageAlt:
+      'Timber sauna with backlit benches against dark wall boards and a stone-filled heater',
     enquiryLabel: 'Sauna',
   },
   {
@@ -172,9 +177,10 @@ export const PRODUCTS: Product[] = [
     closing: 'Beautiful on the surface. Properly engineered underneath.',
     cta: 'Discuss a steam room',
     imageSide: 'right',
-    image: '/images/work/steam-landscape.jpg',
+    /** Picture supplied by the client, not one of our builds. Confirm its source before launch. */
+    image: '/images/steam-glass.jpg',
     imageAlt:
-      'Mosaic-tiled steam room with an L-shaped bench and brass shower, seen through its frameless glass door',
+      'Steam room behind a frameless glass front, with mosaic benches on three sides and marble-effect walls',
     enquiryLabel: 'Steam room',
   },
   {

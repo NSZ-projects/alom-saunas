@@ -42,8 +42,8 @@ Every variable is optional in development. Set them all in production.
 - [ ] **FAQ:** replace the `[£XX,XXX]` budget in `content/site.ts`.
 - [ ] **Privacy policy:** replace the placeholder ending of `PRIVACY.body` with reviewed copy, and make
       the cookie banner describe the cookies actually set.
-- [ ] **Wellness photo:** swap the Unsplash stand-in, `public/images/wellness-huum.jpg`, for a finished
-      client space.
+- [ ] **Service photos:** swap the stock stand-ins (`sauna-auroom.jpg`, `steam-glass.jpg` and
+      `wellness-huum.jpg` in `public/images/`) for finished client spaces.
 - [ ] **Sharing image:** replace the text-only placeholder in `app/opengraph-image.tsx`.
 - [ ] **Testimonials:** hidden for now. Fill in the names and dates in `content/site.ts` and get client
       permission before adding `<Testimonials />` back to `app/page.tsx`.
