@@ -1,15 +1,9 @@
 'use client';
 
-import { useEffect, useState, useSyncExternalStore } from 'react';
+import { useState, useSyncExternalStore } from 'react';
 
 import { useSite } from '@/context/site';
 import { COOKIE_BANNER } from '@/content/site';
-
-/** Room the hero leaves for the banner while it is on screen. */
-const HERO_PAD = '110px';
-
-const setHeroPad = (value: string) =>
-  document.documentElement.style.setProperty('--cookie-pad', value);
 
 const subscribe = (onChange: () => void) => {
   window.addEventListener('storage', onChange);
@@ -35,10 +29,6 @@ export const CookieBanner = () => {
 
   const visible = !consented && !dismissed;
 
-  useEffect(() => {
-    setHeroPad(visible ? HERO_PAD : '0px');
-  }, [visible]);
-
   const accept = () => {
     try {
       localStorage.setItem(COOKIE_BANNER.storageKey, '1');
@@ -50,12 +40,13 @@ export const CookieBanner = () => {
 
   if (!visible) return null;
 
+  /* Overlays the page and never moves it. One compact row keeps the hero's buttons clear on phones. */
   return (
     <div
-      className="bg-ink text-bone fixed inset-x-0 bottom-0 z-[80] flex flex-wrap items-center justify-between gap-4 px-[clamp(20px,4vw,44px)] py-4"
+      className="bg-ink text-bone fixed inset-x-0 bottom-0 z-[80] flex items-center justify-between gap-4 px-[clamp(20px,4vw,44px)] py-4 max-[760px]:py-3"
       style={{ boxShadow: '0 -6px 24px rgb(0 0 0 / 0.25)' }}
     >
-      <p className="text-bone/72 text-[13px] leading-[1.6]">
+      <p className="text-bone/72 text-[13px] leading-[1.6] max-[760px]:text-xs max-[760px]:leading-[1.5]">
         {COOKIE_BANNER.text}{' '}
         <button className="text-ember underline" onClick={openPrivacy} type="button">
           {COOKIE_BANNER.linkLabel}
@@ -63,7 +54,7 @@ export const CookieBanner = () => {
         .
       </p>
       <button
-        className="rounded-button bg-copper text-bone hover:bg-copper-dark px-6 py-2.5 text-[11px] font-semibold tracking-[0.22em] uppercase transition-colors duration-[300ms]"
+        className="rounded-button bg-copper text-bone hover:bg-copper-dark shrink-0 px-6 py-2.5 text-[11px] font-semibold tracking-[0.22em] uppercase transition-colors duration-[300ms]"
         onClick={accept}
         type="button"
       >

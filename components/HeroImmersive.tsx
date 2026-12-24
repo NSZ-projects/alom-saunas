@@ -43,11 +43,10 @@ export const HeroImmersive = () => {
     return () => clearInterval(timer);
   }, [go, slide]);
 
+  /* The vertical padding is the nav's height: on short screens the hero grows past the
+     fold instead of letting the copy slide up under the logo. */
   return (
-    <header
-      className="bg-ink text-bone relative flex h-[100dvh] flex-col items-center justify-center overflow-hidden px-[clamp(24px,5vw,48px)] text-center"
-      style={{ paddingBottom: 'var(--cookie-pad, 0px)' }}
-    >
+    <header className="bg-ink text-bone relative flex min-h-[100dvh] flex-col items-center justify-center overflow-hidden px-[clamp(24px,5vw,48px)] py-[84px] text-center max-[760px]:py-16">
       {HERO_SLIDES.map(({ alt, src }, index) => (
         <div
           className="absolute inset-0"
@@ -115,20 +114,14 @@ export const HeroImmersive = () => {
 
       <div
         aria-hidden
-        className="text-bone/55 pointer-events-none absolute left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-1.5 text-[10px] font-medium tracking-[0.34em] uppercase max-[760px]:hidden"
-        style={{
-          bottom: 'calc(40px + var(--cookie-pad, 0px))',
-          animation: 'scrollcue 2.6s ease-in-out infinite',
-        }}
+        className="text-bone/55 pointer-events-none absolute bottom-10 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-1.5 text-[10px] font-medium tracking-[0.34em] uppercase max-[760px]:hidden"
+        style={{ animation: 'scrollcue 2.6s ease-in-out infinite' }}
       >
         {HERO.scrollCue}
         <span className="text-base leading-none">⌄</span>
       </div>
 
-      <div
-        className="absolute right-[clamp(20px,4vw,44px)] z-10 flex flex-col items-end gap-1.5"
-        style={{ bottom: 'calc(32px + var(--cookie-pad, 0px))' }}
-      >
+      <div className="absolute right-[clamp(20px,4vw,44px)] bottom-8 z-10 flex flex-col items-end gap-1.5">
         <p aria-live="polite" className="text-bone/45 text-[11px] font-medium tracking-[0.16em]">
           {pad(slide + 1)} / {pad(HERO_SLIDES.length)}
         </p>
