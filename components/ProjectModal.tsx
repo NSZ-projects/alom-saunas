@@ -160,6 +160,7 @@ export const ProjectModal = () => {
                         {photo.caption}
                       </p>
                     )}
+                    <p className="text-ink/70 mt-1.5 text-sm leading-[1.6]">{photo.description}</p>
                   </li>
                 ))}
               </ul>

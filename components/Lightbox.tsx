@@ -99,9 +99,10 @@ export const Lightbox = ({ index, onChange, photos }: LightboxProps) => {
             </button>
           </div>
 
-          <p className="text-bone/70 min-h-[52px] px-5 py-4 text-center text-[11px] tracking-[0.2em] uppercase">
-            {photo.caption}
-          </p>
+          <div className="min-h-[84px] px-5 py-4 text-center">
+            <p className="text-bone/70 text-[11px] tracking-[0.2em] uppercase">{photo.caption}</p>
+            <p className="text-bone/85 mt-1.5 text-sm leading-[1.6]">{photo.description}</p>
+          </div>
         </div>
       )}
     </dialog>

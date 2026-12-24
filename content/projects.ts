@@ -6,6 +6,8 @@ export interface ProjectPhoto {
 
 /** Gallery photos keep their own shape, so they carry their pixel size. */
 export interface GalleryPhoto extends ProjectPhoto {
+  /** One plain sentence under the photo, saying what it shows. */
+  description: string;
   width: number;
   height: number;
 }
@@ -37,17 +39,27 @@ export const PROJECTS: Project[] = [
       'A timber sauna, a mosaic-tiled steam room and a shower, brought together in one private suite. We designed it and built it from the stud framing up.',
     ],
     cover: {
-      src: '/images/work/case-suite.jpg',
-      alt: 'The finished suite: steam room, mosaic shower and glass-fronted timber sauna side by side',
+      /* Three of our own photos side by side: steam room, sauna and shower. */
+      src: '/images/work/cover-suite.jpg',
+      alt: 'The finished steam room, timber sauna and mosaic shower, side by side',
     },
     gallery: [
-      /* Chronological, by capture date: framing, fit-out, then the finished rooms. */
+      /* The build in order, by capture date, in 10 photos at most: bare room, framing, fit-out, tiling, finished rooms. */
+      {
+        src: '/images/work/gallery-bare-room.jpg',
+        width: 1400,
+        height: 1120,
+        alt: 'The empty room at the start, with the walls and ceiling opened up to the insulation and joists',
+        caption: 'The room at the start',
+        description: 'The walls and ceiling opened up, before anything was built.',
+      },
       {
         src: '/images/work/gallery-framing.jpg',
         width: 1800,
         height: 1350,
         alt: 'Timber stud framing and insulation boards going up for the suite',
         caption: 'Framing',
+        description: 'Timber framing marks out the steam room, shower and sauna.',
       },
       {
         src: '/images/work/gallery-insulation.jpg',
@@ -55,6 +67,8 @@ export const PROJECTS: Project[] = [
         height: 1753,
         alt: 'The sauna walls and ceiling lined with foil-faced insulation, with the first timber battens fixed',
         caption: 'Insulation',
+        description:
+          'Foil-faced insulation lines the sauna walls and ceiling, ready for the timber battens.',
       },
       {
         src: '/images/work/gallery-steam-base.jpg',
@@ -62,6 +76,8 @@ export const PROJECTS: Project[] = [
         height: 1494,
         alt: 'The steam room formed in waterproof board, with built-in benches and floor tiles being levelled',
         caption: 'Steam room base',
+        description:
+          'Waterproof boards and built-in benches, with the floor tiles being levelled around the drain.',
       },
       {
         src: '/images/work/gallery-lining.jpg',
@@ -69,20 +85,24 @@ export const PROJECTS: Project[] = [
         height: 1480,
         alt: 'The sauna walls and ceiling lined with vertical timber boards',
         caption: 'Timber lining',
+        description: 'Timber boards fitted to the sauna walls and ceiling.',
       },
       {
-        src: '/images/work/gallery-benches.jpg',
-        width: 1400,
-        height: 1617,
-        alt: 'Tiered timber benches and backrests fitted in the sauna, before the lighting',
-        caption: 'Benches',
-      },
-      {
-        src: '/images/work/craft-mosaic.jpg',
+        src: '/images/work/gallery-tiling.jpg',
         width: 1440,
         height: 1800,
-        alt: 'Mosaic tiles being set by hand on the curved shower wall',
-        caption: 'Mosaic, set by hand',
+        alt: 'The curved shower wall half tiled, with a sheet of mosaic being pressed into fresh adhesive',
+        caption: 'Tiling',
+        description: 'The shower wall half done, with the mosaic set by hand around the curve.',
+      },
+      {
+        src: '/images/work/gallery-whole-room.jpg',
+        width: 1800,
+        height: 900,
+        alt: 'The whole wellness room during the build, with a skylight, covered mirrors and floor protection down',
+        caption: 'The whole room, mid-build',
+        description:
+          'The full space around the sauna, with the mirrors covered and the floor protected.',
       },
       {
         src: '/images/work/gallery-sauna.jpg',
@@ -90,20 +110,7 @@ export const PROJECTS: Project[] = [
         height: 1945,
         alt: 'The finished timber sauna with lit tiered benches and a black electric heater',
         caption: 'Sauna',
-      },
-      {
-        src: '/images/work/gallery-steam-tiled.jpg',
-        width: 1400,
-        height: 1710,
-        alt: 'The mosaic-tiled steam room and bench before the glass door went in',
-        caption: 'Steam room, before the door',
-      },
-      {
-        src: '/images/work/gallery-shower.jpg',
-        width: 1400,
-        height: 1749,
-        alt: 'Curved mosaic shower with a ceiling rain head and brass fittings',
-        caption: 'Shower',
+        description: 'Lit benches and an electric heater behind a glass front.',
       },
       {
         src: '/images/work/steam.jpg',
@@ -111,13 +118,15 @@ export const PROJECTS: Project[] = [
         height: 1437,
         alt: 'Mosaic-tiled steam room with an L-shaped bench, brass fittings and a frameless glass door',
         caption: 'Steam room',
+        description: 'The finished steam room, with an L-shaped bench and a frameless glass door.',
       },
       {
-        src: '/images/work/gallery-lounge.jpg',
-        width: 1800,
-        height: 1350,
-        alt: 'The lounge and sauna seen through the glass wall, with a dining table, chairs and a basin',
-        caption: 'Lounge and sauna',
+        src: '/images/work/case-suite.jpg',
+        width: 1274,
+        height: 956,
+        alt: 'The finished suite: steam room, mosaic shower and glass-fronted timber sauna side by side',
+        caption: 'The finished suite',
+        description: 'Steam room, shower and sauna, side by side behind glass.',
       },
     ],
   },
