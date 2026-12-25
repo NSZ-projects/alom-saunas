@@ -40,6 +40,8 @@ Every variable is optional in development. Set them all in production.
 - [ ] **Resend:** verify the sending domain and set `RESEND_API_KEY`, or enquiries will not be emailed.
 - [ ] **Domain:** set `NEXT_PUBLIC_SITE_URL`, and add a street address to the JSON-LD in `app/layout.tsx`.
 - [ ] **FAQ:** replace the `[£XX,XXX]` budget in `content/site.ts`.
+- [ ] **Team:** replace the bracketed names, roles and bios in `TEAM` in `content/site.ts` and add both
+      portraits (4:5).
 - [ ] **Privacy policy:** replace the placeholder ending of `PRIVACY.body` with reviewed copy, and make
       the cookie banner describe the cookies actually set.
 - [ ] **Service photos:** swap the stock stand-ins (`sauna-auroom.jpg`, `steam-glass.jpg` and

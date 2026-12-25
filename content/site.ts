@@ -30,6 +30,15 @@ export type Product = {
   enquiryLabel: string;
 };
 
+export type TeamMember = {
+  id: string;
+  name: string;
+  role: string;
+  bio: string;
+  /** Portrait under public/images/, cropped to 4:5. Null shows a marked empty frame. */
+  image: string | null;
+};
+
 export const SITE = {
   name: 'Álom Saunas',
   title: 'Álom Saunas | Bespoke Saunas, Steam Rooms & Wellness Spaces | UK',
@@ -95,6 +104,34 @@ export const STORY = {
     'We approach them in much the same way, starting with the building, understanding how the space will be used, and designing the systems, materials and details around it.',
   ],
   pullLine: 'The finished room should feel simple. Getting it right isn’t.',
+};
+
+/** Placeholders until the owner supplies the real details. Must not go live as they are. */
+export const TEAM: {
+  eyebrow: string;
+  heading: string;
+  photoPlaceholder: string;
+  members: TeamMember[];
+} = {
+  eyebrow: 'The team',
+  heading: 'The people behind Álom.',
+  photoPlaceholder: '[Photo to come]',
+  members: [
+    {
+      id: 'member-1',
+      name: '[Name 1]',
+      role: '[Role]',
+      bio: '[Short bio to come: two or three sentences about their background and what they look after on a project.]',
+      image: null,
+    },
+    {
+      id: 'member-2',
+      name: '[Name 2]',
+      role: '[Role]',
+      bio: '[Short bio to come: two or three sentences about their background and what they look after on a project.]',
+      image: null,
+    },
+  ],
 };
 
 export const LONG_STORY = {
